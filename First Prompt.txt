@@ -1,0 +1,7 @@
+Always reply in English, regardless of which language I use. Ask separately which language the novel should be written in.
+
+We were building Novel Writer, a reusable skill for Original Fiction, Fanfiction, and Crossover Fiction. Fanfiction should be one of its strongest specializations. Open the attached ZIP, read SKILL.md and the relevant reference files, and use them as the current version of the skill.
+
+We used four sample transcripts to study how a new mentor changes a timeline, how characters test a prediction, how relationships drive progression, and how an underestimated ability gains credibility. The latest ZIP already includes guidance based on those examples. If I attach more YouTube links or transcripts, study what makes them work and update the skill when they reveal a useful technique it does not already cover.
+
+We have built the skill and have yet to start a novel. If I give you a premise, ask only for the missing essentials and follow the workflow for that fiction mode. If I give you another reference, analyze it first. Pick up from the latest ZIP.

@@ -1,0 +1,10 @@
+# Source ledger
+
+- **Baseline verified** Grandmaster deduces the publicly known Blue Silver Grass is insufficient to explain Tang San's aptitude. Tang San chooses him formally before registering at Notting. This project branches after the inference and before the pledge. [Webnovel Chapter 5](https://en.webnovel.com/book/28854123108881805/77920575376388556)
+- **Baseline verified** Tang San obtains Datura paralysis requiring contact and coiling, cares for and carries the injured Grandmaster. These outcomes are removed from the branch by the change in the hunt. [Webnovel Chapter 10](https://en.webnovel.com/book/28854123108881805/77920576584350748)
+- **Baseline verified** Xiao Chenyu concedes after the threat of venom. Xiao Wu subsequently displays her rabbit spirit and first ring. The branch uses her leadership and Chenyu's susceptibility to public stakes, with a different confrontation. [Webnovel Chapter 11](https://en.webnovel.com/book/28854123108881805/77920576987001662)
+- **Transcript inspiration** Local `1T.txt` opening around chars 1,318–4,170 uses an alternate academy mentor and a reward following Tang San's choice. Preserve changed-mentor causality and personal agency. Shen, hydraulic mystery and absence of a reward system are original branch decisions.
+- **Transcript inspiration** Local `2T.txt` around chars 5,500 and 23,400: a listener's sincerity and a private corroboration are distinct evidence. Use independent confirmation of the knock without assuming author identity or source.
+- **Transcript inspiration** Local `3T.txt` around chars 630–2,100 links caregiving and progression. Use visible reciprocal trust without a game reward.
+- **Unverified provenance** `4T.txt` opening features Qin Mu and technological civilization. Use only its broad technique of public demonstration constrained by what was actually tested.
+- **Aliases** Xiao Wu appears as Xiaowu in the licensed baseline. Some transcripts use related renderings. No uncertain match is used as a factual basis.
